@@ -1,0 +1,13 @@
+/* captured.css — Captured piece trays. */
+
+.captured {
+  display: flex;
+  gap: 1px;
+  flex-wrap: wrap;
+  min-height: 22px;
+  align-items: center;
+}
+
+.captured--empty {
+  min-height: 22px;
+}

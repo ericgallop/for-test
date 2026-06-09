@@ -1,0 +1,68 @@
+/* settings.css — Settings forms. */
+
+.settings {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.settings__message {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: var(--color-success);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  margin-bottom: 14px;
+}
+
+.settings__error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: var(--color-danger);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  margin-bottom: 14px;
+}
+
+.settings__panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-large);
+  padding: 22px 24px;
+  margin-bottom: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.settings__panel h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.settings__panel label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.settings__checkbox {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 10px !important;
+  font-weight: 400 !important;
+}
+
+.settings__checkbox input {
+  width: auto;
+}
+
+.settings__panel input[type='color'] {
+  width: 56px;
+  height: 34px;
+  padding: 2px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}

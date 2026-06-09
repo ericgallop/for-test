@@ -1,0 +1,67 @@
+/* game-page.css — Play screen layout. */
+
+.game-page {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.game-page__board-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.game-page__opponent,
+.game-page__self {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 34px;
+}
+
+.game-page__player-name {
+  font-weight: 600;
+}
+
+.game-page__thinking {
+  color: var(--color-text-muted);
+  font-style: italic;
+  font-size: 0.88rem;
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 1; }
+}
+
+.game-page__error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: var(--color-danger);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 0.9rem;
+}
+
+.game-page__sidebar {
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.game-page__moves-title {
+  margin: 6px 0 0;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 900px) {
+  .game-page__sidebar { width: min(92vw, 560px); }
+}

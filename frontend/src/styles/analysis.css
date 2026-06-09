@@ -1,0 +1,140 @@
+/* analysis.css — Analysis board layout. */
+
+.analysis {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.analysis__board-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.analysis__fen-row {
+  display: flex;
+  gap: 8px;
+  width: min(92vw, 560px);
+}
+
+.analysis__fen-input {
+  flex: 1;
+  font-family: ui-monospace, monospace;
+  font-size: 0.85rem;
+}
+
+.analysis__error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: var(--color-danger);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 0.9rem;
+}
+
+.analysis__results {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+
+.analysis__score {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.analysis__status {
+  margin-left: 8px;
+  color: var(--color-text-muted);
+  font-size: 0.88rem;
+}
+
+.analysis__lines {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.analysis__lines li {
+  padding: 3px 0;
+}
+
+.analysis__line-score {
+  margin-left: 10px;
+  color: var(--color-text-muted);
+  font-family: ui-monospace, monospace;
+  font-size: 0.85rem;
+}
+
+.analysis__sidebar {
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.analysis__panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.analysis__panel h3 { margin-top: 0; }
+
+.analysis__save-row {
+  display: flex;
+  gap: 8px;
+}
+
+.analysis__empty {
+  color: var(--color-text-muted);
+}
+
+.analysis__positions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.analysis__positions li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.analysis__position-load {
+  flex: 1;
+  text-align: left;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 7px 11px;
+  cursor: pointer;
+}
+
+.analysis__position-load:hover {
+  border-color: var(--color-primary);
+}
+
+.analysis__position-delete {
+  border: none;
+  background: none;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.analysis__position-delete:hover {
+  color: var(--color-danger);
+}
+
+@media (max-width: 900px) {
+  .analysis__sidebar { width: min(92vw, 560px); }
+}

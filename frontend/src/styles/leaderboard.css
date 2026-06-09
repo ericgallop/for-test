@@ -1,0 +1,104 @@
+/* leaderboard.css — Rankings table. */
+
+.leaderboard {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.leaderboard__header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.leaderboard__header h1 {
+  margin: 0;
+}
+
+.leaderboard__tabs {
+  display: flex;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.leaderboard__tab {
+  border: none;
+  background: var(--color-surface);
+  padding: 8px 18px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.leaderboard__tab--active {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.leaderboard__my-rank {
+  margin-left: auto;
+  color: var(--color-text-muted);
+}
+
+.leaderboard__table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.leaderboard__table th {
+  text-align: left;
+  padding: 11px 14px;
+  background: #f3f2ef;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-text-muted);
+}
+
+.leaderboard__table td {
+  padding: 11px 14px;
+  border-top: 1px solid var(--color-border);
+}
+
+.leaderboard__rank {
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.leaderboard__row--top1 .leaderboard__rank { color: #d4af37; }
+.leaderboard__row--top2 .leaderboard__rank { color: #9ca3af; }
+.leaderboard__row--top3 .leaderboard__rank { color: #b08d57; }
+
+.leaderboard__player {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+.leaderboard__player small {
+  display: block;
+  color: var(--color-text-muted);
+}
+
+.leaderboard__avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 600;
+}
+
+.leaderboard__rating {
+  font-weight: 700;
+}

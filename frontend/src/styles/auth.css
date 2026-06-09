@@ -1,0 +1,56 @@
+/* auth.css — Login and registration forms. */
+
+.auth-page {
+  display: flex;
+  justify-content: center;
+  padding: 48px 16px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-large);
+  box-shadow: var(--shadow);
+  padding: 30px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-card h2 {
+  margin: 0 0 4px;
+  text-align: center;
+}
+
+.auth-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.auth-card__error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: var(--color-danger);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  font-size: 0.92rem;
+}
+
+.auth-card__field-errors {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--color-danger);
+  font-size: 0.88rem;
+}
+
+.auth-card__footer {
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+  margin: 4px 0 0;
+}

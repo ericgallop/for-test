@@ -1,0 +1,44 @@
+/* game-controls.css — Status banner and action buttons. */
+
+.game-controls {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.game-controls__status {
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.game-controls__status--check { color: var(--color-warning); }
+.game-controls__status--checkmate,
+.game-controls__status--resigned { color: var(--color-danger); }
+.game-controls__status--stalemate,
+.game-controls__status--draw_agreed,
+.game-controls__status--draw_fifty_move,
+.game-controls__status--draw_insufficient_material { color: var(--color-text-muted); }
+
+.game-controls__opening {
+  font-weight: 400;
+  font-size: 0.83rem;
+  color: var(--color-text-muted);
+}
+
+.game-controls__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.game-controls__confirm-label {
+  font-weight: 600;
+  color: var(--color-danger);
+}

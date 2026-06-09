@@ -1,0 +1,113 @@
+/* lobby.css — New game setup and active game list. */
+
+.lobby {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.lobby__error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: var(--color-danger);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  margin-bottom: 16px;
+}
+
+.lobby__panel {
+  margin-bottom: 22px;
+}
+
+.lobby__panel h2 {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.lobby__options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.lobby__options--inline {
+  grid-template-columns: repeat(2, minmax(120px, 200px));
+}
+
+.lobby__option {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  align-items: flex-start;
+  text-align: left;
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 13px 15px;
+  cursor: pointer;
+  transition: border-color 0.12s ease;
+}
+
+.lobby__option span {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.lobby__option:hover {
+  border-color: #c7c3ba;
+}
+
+.lobby__option--active {
+  border-color: var(--color-primary);
+  background: #eef2ff;
+}
+
+.lobby__start {
+  width: 100%;
+  margin: 8px 0 36px;
+}
+
+.lobby__active h2 {
+  font-size: 1.15rem;
+}
+
+.lobby__empty {
+  color: var(--color-text-muted);
+}
+
+.lobby__game-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lobby__game {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+.lobby__game:hover {
+  border-color: var(--color-primary);
+}
+
+.lobby__game-players { font-weight: 600; }
+.lobby__game-status { color: var(--color-warning); font-size: 0.88rem; }
+.lobby__game-date { color: var(--color-text-muted); font-size: 0.85rem; }
+
+.lobby__history-link {
+  display: inline-block;
+  margin-top: 14px;
+}

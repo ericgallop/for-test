@@ -1,0 +1,142 @@
+/* puzzles.css — Tactics trainer layout. */
+
+.puzzles {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.puzzles__board-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.puzzles__prompt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.puzzles__turn {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.puzzles__theme-badge {
+  background: #eef2ff;
+  color: var(--color-primary);
+  border-radius: 999px;
+  padding: 2px 11px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.puzzles__difficulty {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.puzzles__progress {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.puzzles__result {
+  border-radius: var(--radius);
+  padding: 16px;
+  border: 1px solid;
+}
+
+.puzzles__result--solved {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.puzzles__result--failed {
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.puzzles__result h3 { margin: 0 0 6px; }
+
+.puzzles__solution {
+  font-family: ui-monospace, monospace;
+  font-size: 0.88rem;
+}
+
+.puzzles__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.puzzles__sidebar {
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.puzzles__panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.puzzles__panel h3 { margin-top: 0; }
+
+.puzzles__themes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.puzzles__theme {
+  border: 1px solid var(--color-border);
+  background: var(--color-bg);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.83rem;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+
+.puzzles__theme--active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+.puzzles__streak {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.puzzles__stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.puzzles__stats-table th {
+  text-align: left;
+  color: var(--color-text-muted);
+  font-weight: 500;
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.puzzles__stats-table td {
+  padding: 4px 6px;
+  text-transform: capitalize;
+}
+
+@media (max-width: 900px) {
+  .puzzles__sidebar { width: min(92vw, 560px); }
+}

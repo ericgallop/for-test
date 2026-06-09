@@ -1,0 +1,83 @@
+/* board.css — Chess board grid and square states. */
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  width: min(92vw, 560px);
+  aspect-ratio: 1;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 4px solid #8a6d4f;
+}
+
+.board--disabled {
+  pointer-events: none;
+  opacity: 0.92;
+}
+
+.square {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  aspect-ratio: 1;
+}
+
+.square--light {
+  background: var(--square-light);
+}
+
+.square--dark {
+  background: var(--square-dark);
+}
+
+.square--selected {
+  background-image: linear-gradient(var(--square-selected), var(--square-selected));
+}
+
+.square--last-move {
+  background-image: linear-gradient(var(--square-highlight), var(--square-highlight));
+}
+
+.square--capturable::after {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  border: 3px solid rgba(220, 38, 38, 0.75);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.square__hint {
+  position: absolute;
+  width: 26%;
+  height: 26%;
+  border-radius: 50%;
+  background: rgba(31, 36, 48, 0.28);
+  pointer-events: none;
+}
+
+.square__label {
+  position: absolute;
+  font-size: 0.62rem;
+  font-weight: 600;
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.square--light .square__label { color: var(--square-dark); }
+.square--dark .square__label { color: var(--square-light); }
+
+.square__label--file {
+  right: 3px;
+  bottom: 2px;
+}
+
+.square__label--rank {
+  left: 3px;
+  top: 2px;
+}

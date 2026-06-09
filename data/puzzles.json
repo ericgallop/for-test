@@ -1,0 +1,170 @@
+[
+  {
+    "fen": "6k1/5ppp/8/8/8/8/5PPP/R5K1 w - - 0 1",
+    "solution_uci": "a1a8",
+    "theme": "back_rank",
+    "difficulty": 800,
+    "description": "Classic back-rank mate: the rook delivers mate on the eighth rank."
+  },
+  {
+    "fen": "3r2k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+    "solution_uci": "d1d8,d8d8",
+    "theme": "back_rank",
+    "difficulty": 900,
+    "description": "Trade into a winning back-rank sequence."
+  },
+  {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5Q2/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+    "solution_uci": "f3f7",
+    "theme": "mate_in_1",
+    "difficulty": 600,
+    "description": "Scholar's mate pattern: the queen takes f7, protected by the bishop."
+  },
+  {
+    "fen": "rnbqkbnr/ppppp2p/5p2/6p1/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 3",
+    "solution_uci": "d1h5",
+    "theme": "mate_in_1",
+    "difficulty": 500,
+    "description": "Punish the weakened kingside: the queen mates on h5."
+  },
+  {
+    "fen": "6k1/pp3ppp/8/2n5/8/2N5/PP3PPP/4R1K1 w - - 0 1",
+    "solution_uci": "e1e8",
+    "theme": "back_rank",
+    "difficulty": 850,
+    "description": "The rook slides home for a back-rank mate."
+  },
+  {
+    "fen": "r3k2r/ppp2ppp/8/4N3/8/8/PPP2PPP/R3K2R w KQkq - 0 1",
+    "solution_uci": "e5c6",
+    "theme": "fork",
+    "difficulty": 1000,
+    "description": "Knight fork hits king and rook simultaneously."
+  },
+  {
+    "fen": "rnb1kbnr/pppp1ppp/8/4p3/6P1/5P1q/PPPPP2P/RNBQKBNR b KQkq - 0 3",
+    "solution_uci": "h3h4",
+    "theme": "mate_in_1",
+    "difficulty": 500,
+    "description": "Deliver the fool's mate: the queen lands on h4."
+  },
+  {
+    "fen": "4r1k1/5ppp/8/8/8/8/2Q2PPP/6K1 w - - 0 1",
+    "solution_uci": "c2c8,e8c8",
+    "theme": "pin",
+    "difficulty": 1100,
+    "description": "Force the rook trade with a pin-based tactic on the c-file."
+  },
+  {
+    "fen": "6k1/5ppp/8/3q4/8/8/5PPP/3R2K1 w - - 0 1",
+    "solution_uci": "d1d5",
+    "theme": "hanging_piece",
+    "difficulty": 750,
+    "description": "The queen is undefended: capture it."
+  },
+  {
+    "fen": "6k1/5ppp/8/8/1b6/8/1P3PPP/1R4K1 w - - 0 1",
+    "solution_uci": "b1b4",
+    "theme": "hanging_piece",
+    "difficulty": 700,
+    "description": "An undefended bishop falls to the rook."
+  },
+  {
+    "fen": "8/8/8/8/8/5k2/4p3/5K2 b - - 0 1",
+    "solution_uci": "e2e1q",
+    "theme": "promotion",
+    "difficulty": 650,
+    "description": "Promote with check-free technique; the pawn becomes a queen."
+  },
+  {
+    "fen": "8/4P3/8/8/8/5k2/8/5K2 w - - 0 1",
+    "solution_uci": "e7e8q",
+    "theme": "promotion",
+    "difficulty": 600,
+    "description": "Push the passed pawn to promotion."
+  },
+  {
+    "fen": "r4rk1/ppp2ppp/8/4N3/2q5/8/PPP2PPP/R2Q1RK1 w - - 0 1",
+    "solution_uci": "e5d7,c4d5,d7f8",
+    "theme": "fork",
+    "difficulty": 1350,
+    "description": "A knight tour picks up material with consecutive forks."
+  },
+  {
+    "fen": "2r3k1/5ppp/8/8/Q7/8/5PPP/6K1 w - - 0 1",
+    "solution_uci": "a4c2,c8c2",
+    "theme": "skewer",
+    "difficulty": 1200,
+    "description": "Line up against the exposed back rank to win the exchange."
+  },
+  {
+    "fen": "6k1/5p1p/6p1/8/8/1B6/5PPP/6K1 w - - 0 1",
+    "solution_uci": "b3f7",
+    "theme": "hanging_piece",
+    "difficulty": 800,
+    "description": "The f7 pawn is loose; the bishop snaps it off with tempo."
+  },
+  {
+    "fen": "r1bq1rk1/ppp2ppp/2np1n2/2b1p1B1/2B1P3/2NP1N2/PPP2PPP/R2Q1RK1 w - - 0 7",
+    "solution_uci": "c3d5,f6d5,c4d5",
+    "theme": "pin",
+    "difficulty": 1400,
+    "description": "Exploit the pinned knight to win the d5 outpost."
+  },
+  {
+    "fen": "8/8/8/3k4/8/3K4/4R3/8 w - - 0 1",
+    "solution_uci": "e2e5",
+    "theme": "endgame",
+    "difficulty": 950,
+    "description": "Cut the king off along the fifth rank — the boxing-in technique."
+  },
+  {
+    "fen": "8/5p2/5k2/8/8/5K2/5P2/8 w - - 0 1",
+    "solution_uci": "f3f4",
+    "theme": "endgame",
+    "difficulty": 1050,
+    "description": "Take the opposition in the king-and-pawn ending."
+  },
+  {
+    "fen": "r2qkb1r/ppp2ppp/2n2n2/3pp1B1/Q3P3/2N5/PPP2PPP/R3KBNR w KQkq - 0 6",
+    "solution_uci": "a4c6,b7c6",
+    "theme": "discovered_attack",
+    "difficulty": 1300,
+    "description": "The queen capture unleashes a discovered threat down the line."
+  },
+  {
+    "fen": "1k6/ppp5/8/8/8/8/PPP5/1K2R3 w - - 0 1",
+    "solution_uci": "e1e8",
+    "theme": "back_rank",
+    "difficulty": 700,
+    "description": "Mate on the back rank — the pawn shield never moved."
+  },
+  {
+    "fen": "6k1/5ppp/8/8/8/8/r4PPP/4R1K1 b - - 0 1",
+    "solution_uci": "a2a1,e1a1",
+    "theme": "skewer",
+    "difficulty": 1150,
+    "description": "Black's rook infiltration forces a winning trade."
+  },
+  {
+    "fen": "rnbqkb1r/pppp1ppp/5n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+    "solution_uci": "g7g6",
+    "theme": "mate_in_2",
+    "difficulty": 1250,
+    "description": "Defend against the scholar's mate threat precisely."
+  },
+  {
+    "fen": "3rkb1r/pp1npppp/2p2n2/5b2/2BP4/2N1PN2/PP3PPP/R1B2RK1 w k - 0 9",
+    "solution_uci": "c4f7,e8f7,f3g5,f7g8,g5e6",
+    "theme": "fork",
+    "difficulty": 1500,
+    "description": "A bishop sacrifice on f7 sets up a royal knight fork."
+  },
+  {
+    "fen": "2kr3r/ppp2ppp/2n5/8/8/8/PPPQ1PPP/2KR3R w - - 0 1",
+    "solution_uci": "d2d8,d8d8,d1d8",
+    "theme": "back_rank",
+    "difficulty": 1450,
+    "description": "Heavy-piece battery crashes through on the d-file."
+  }
+]
